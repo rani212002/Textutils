@@ -1,0 +1,23 @@
+.custom_footer
+{
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+}
+/* body
+{
+   color: white;
+  background-color: black;
+} */
+.darktheme
+{
+  color: white;
+  background-color: black;
+}
+
+.lighttheme
+{
+  color: rgb(0, 0, 0);
+  background-color: white;
+}
